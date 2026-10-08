@@ -14,11 +14,11 @@
   "license": "MIT",
   "homepage": "https://github.com/hive-engine/outpost#readme",
   "scripts": {
-    "dev": "nuxt",
-    "build": "nuxt build",
-    "start": "nuxt start",
-    "build:modern": "nuxt build --modern=server",
-    "start:modern": "nuxt start --modern=server",
+    "dev": "node init && nuxt",
+    "build": "node init && nuxt build",
+    "start": "node init && nuxt start",
+    "build:modern": "node init && nuxt build --modern=server",
+    "start:modern": "node init && nuxt start --modern=server",
     "generate": "nuxt generate",
     "lint:js": "eslint --ext \".js,.vue\" --ignore-path .gitignore .",
     "lint": "npm run lint:js"
